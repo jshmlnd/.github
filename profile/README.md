@@ -9,9 +9,10 @@ I'm a passionate developer who loves building innovative solutions across web, m
 
 #### 👨🏻‍💻 Recent Projects
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-blue?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/ust-legazpi-mhss) <sup> - University Counseling Web Application</sup><br/>
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-blue?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/my-portfolio) <sup> - Portfolio Website</sup><br />
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-blue?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/ani-mei) <sup> - Free Anime Streaming Website</sup><br />
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-orange?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/ust-legazpi-mhss) <sup> - University Counseling Web Application</sup><br/>
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-green?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/my-portfolio) <sup> - Portfolio Website</sup><br />
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-pink?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/ani-mei) <sup> - Free Anime Streaming Website</sup><br />
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-pink?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/MeiShortsAI) <sup> - AI Drama Shorts Streaming Website</sup><br />
 
 #### 🛠️ Tech Stack
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)
