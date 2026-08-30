@@ -4,8 +4,8 @@ I'm a passionate developer who loves building innovative solutions across web, m
 
 - 🔭 I'm currently working on full-stack web applications
 - 🌱 I'm learning AI/ML and exploring new technologies
-- 💻 I build mobile apps and web experiences
-- 📫 How to reach me: [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/jshmlnd)
+- 💻 I build mobile apps and full stack websites
+- 📫 How to reach me: [joshua.malonda11@gmail.com](mailto:joshua.malonda11@gmail.com)
 
 #### 👨🏻‍💻 Recent Projects
 
