@@ -14,6 +14,8 @@ I'm a passionate developer who loves building innovative solutions across web, m
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-pink?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/ani-mei) <sup> - Free Anime Streaming Website</sup><br />
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-pink?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/MeiShortsAI) <sup> - AI Drama Shorts Streaming Website</sup><br />
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/smors-saas) <sup> - SMORS e-commerce Website</sup><br />
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-white?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/oreo-boy) <sup> - Oreo boy Desktop Assistant</sup><br />
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-red?logo=github&style=flat&labelColor=181717)](https://github.com/jshmlnd/calify) <sup> - Calify Player</sup><br />
 
 #### 🛠️ Tech Stack
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)
